@@ -2,10 +2,10 @@
 
 export const container = "mx-auto w-full max-w-6xl";
 
-export const section = "scroll-mt-20 px-6 py-20 md:py-24";
+export const section = "px-6 py-20 md:py-24";
 
 export const sectionAlt =
-  "scroll-mt-20 border-y border-slate-200 bg-slate-50 px-6 py-20 md:py-24 dark:border-white/10 dark:bg-navy-900";
+  "border-y border-slate-200 bg-slate-50 px-6 py-20 md:py-24 dark:border-white/10 dark:bg-navy-900";
 
 export const eyebrow =
   "text-sm font-semibold uppercase tracking-wider text-brand dark:text-accent";

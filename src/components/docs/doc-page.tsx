@@ -75,7 +75,7 @@ export function DocPageView({ page }: { page: DocPage }) {
               key={section.id}
               id={section.id}
               aria-labelledby={`${section.id}-title`}
-              className="scroll-mt-24 border-t border-slate-200 pt-10 mt-12 first:mt-10 dark:border-white/10"
+              className="border-t border-slate-200 pt-10 mt-12 first:mt-10 dark:border-white/10"
             >
               <h2 id={`${section.id}-title`} className="text-2xl font-bold tracking-tight">
                 {section.title}
