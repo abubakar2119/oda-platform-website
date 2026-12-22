@@ -1,6 +1,7 @@
 import { Contribute } from "@/components/contribute";
 import { LocalSetupTeaser } from "@/components/local-setup-teaser";
 import { DataOverview } from "@/components/data-overview";
+import { PlatformScreens } from "@/components/platform-screens";
 import { Developer } from "@/components/developer";
 import { Documentation } from "@/components/documentation";
 import { Features } from "@/components/features";
@@ -23,6 +24,7 @@ export default function Home() {
       <main id="main">
         <Hero />
         <DataOverview />
+        <PlatformScreens />
         <Features />
         <HowItWorks />
         <TechStack />

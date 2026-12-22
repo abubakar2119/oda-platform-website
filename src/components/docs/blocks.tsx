@@ -2,6 +2,7 @@ import type { Block } from "@/lib/docs/content";
 import { StatusBadge, type Status } from "../badges";
 import { CodeBlock } from "./code-block";
 import { ModuleExplorer } from "./module-explorer";
+import { Screenshot } from "../screenshot";
 import { StepList } from "./steps";
 import { ArchitectureDiagram, DataFlowDiagram, ImportWorkflowDiagram } from "./diagrams";
 
@@ -148,6 +149,12 @@ function BlockView({ block, storageKey }: { block: Block; storageKey: string }) 
             <BlockList blocks={block.blocks} storageKey={storageKey} />
           </div>
         </details>
+      );
+    case "image":
+      return (
+        <div className="my-6">
+          <Screenshot src={block.src} width={block.width} height={block.height} alt={block.alt} caption={block.caption} sizes="(min-width: 1024px) 720px, 100vw" />
+        </div>
       );
     case "diagram":
       switch (block.name) {

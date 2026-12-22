@@ -34,7 +34,8 @@ export type Block =
   | { type: "table"; head: string[]; rows: string[][] }
   | { type: "note"; tone: "info" | "warning" | "status"; text: string }
   | { type: "details"; summary: string; blocks: Block[] }
-  | { type: "diagram"; name: DiagramName };
+  | { type: "diagram"; name: DiagramName }
+  | { type: "image"; src: string; width: number; height: number; alt: string; caption: string };
 
 export type DiagramName =
   | "architecture"
@@ -224,6 +225,21 @@ export const docPages: DocPage[] = [
                 "The technical article list, which can be empty on a fresh install.",
               ],
             ],
+          },
+        ],
+      },
+      {
+        id: "verify-example",
+        title: "What the data table looks like",
+        blocks: [
+          {
+            type: "image",
+            src: "/images/screenshots/sanitized/chart-explorer-gdp-data-table.png",
+            width: 1215,
+            height: 602,
+            alt: "Table of GDP in current US dollars for the United States, one row per year from 2015 to 2024.",
+            caption:
+              "The data table under the chart explorer, showing stored sample values for the United States, not live World Bank data. After step 10 (sample data loaded), the chart explorer shows a similar table.",
           },
         ],
       },
