@@ -47,11 +47,12 @@ export function repoFileUrl(path: string) {
 
 export const navItems = [
   { label: "Home", href: "/", id: null },
-  { label: "Platform", href: "#platform", id: "platform" },
-  { label: "Features", href: "#features", id: "features" },
-  { label: "Architecture", href: "#architecture", id: "architecture" },
-  { label: "Documentation", href: "#documentation", id: "documentation" },
-  { label: "Developer", href: "#developer", id: "developer" },
+  { label: "Platform", href: "/#platform", id: "platform" },
+  { label: "Features", href: "/#features", id: "features" },
+  { label: "Architecture", href: "/#architecture", id: "architecture" },
+  { label: "Roadmap", href: "/roadmap", id: null },
+  { label: "Docs", href: "/docs", id: null },
+  { label: "Developer", href: "/#developer", id: "developer" },
 ] as const;
 
 /** Documentation that exists in the backend repository (verified paths). */

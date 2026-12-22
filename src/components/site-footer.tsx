@@ -1,9 +1,17 @@
 import Link from "next/link";
-import { documentation, externalLinks, navItems, repositories, siteName } from "@/lib/site";
+import { externalLinks, navItems, repositories, siteName } from "@/lib/site";
 import { container } from "@/lib/ui";
 import { CopyrightYear } from "./copyright-year";
 import { ExternalLink } from "./external-link";
 import { Logo } from "./logo";
+
+const docsLinks = [
+  { title: "Getting Started", href: "/docs" },
+  { title: "Local Installation", href: "/docs/local-installation" },
+  { title: "Architecture", href: "/docs/architecture" },
+  { title: "Testing", href: "/docs/testing" },
+  { title: "Troubleshooting", href: "/docs/troubleshooting" },
+];
 
 const linkClass =
   "text-slate-600 transition-colors hover:text-brand dark:text-slate-400 dark:hover:text-accent";
@@ -30,9 +38,9 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-2.5 text-sm">
             {navItems.map((item) => (
               <li key={item.label}>
-                <a href={item.href} className={linkClass}>
+                <Link href={item.href} className={linkClass}>
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
@@ -40,17 +48,14 @@ export function SiteFooter() {
 
         <nav aria-labelledby="footer-docs">
           <h2 id="footer-docs" className="text-sm font-semibold">
-            Documentation
+            Developer docs
           </h2>
           <ul className="mt-4 space-y-2.5 text-sm">
-            {documentation.slice(0, 4).map((doc) => (
-              <li key={doc.title}>
-                <ExternalLink
-                  href={`${externalLinks.githubRepository}/blob/${externalLinks.githubRepositoryBranch}/${doc.path}`}
-                  className={`${linkClass} inline-flex items-center gap-1`}
-                >
+            {docsLinks.map((doc) => (
+              <li key={doc.href}>
+                <Link href={doc.href} className={linkClass}>
                   {doc.title}
-                </ExternalLink>
+                </Link>
               </li>
             ))}
           </ul>

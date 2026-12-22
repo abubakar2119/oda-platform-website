@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { navItems, primaryRepository, repositories } from "@/lib/site";
 import { container } from "@/lib/ui";
@@ -11,7 +12,7 @@ import { ThemeToggle } from "./theme-toggle";
 
 const sectionIds = navItems.flatMap((item) => (item.id ? [item.id] : []));
 
-/** Id of the section currently in view, or null at the top of the page. */
+/** Id of the home-page section in view, or null at the top of the page. */
 function useActiveSection(ids: string[]) {
   const [active, setActive] = useState<string | null>(null);
 
@@ -50,6 +51,7 @@ function linkClass(isActive: boolean) {
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const active = useActiveSection(sectionIds);
+  const pathname = usePathname();
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -60,8 +62,11 @@ export function SiteHeader() {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [menuOpen]);
 
-  function isActive(id: string | null) {
-    return id === null ? active === null : active === id;
+  /** Anchors are current on the home page only; routes match by path prefix. */
+  function isCurrent(item: (typeof navItems)[number]) {
+    if (item.id) return pathname === "/" && active === item.id;
+    if (item.href === "/") return pathname === "/" && active === null;
+    return pathname === item.href || pathname.startsWith(`${item.href}/`);
   }
 
   return (
@@ -81,18 +86,21 @@ export function SiteHeader() {
         </Link>
 
         <nav aria-label="Primary" className="hidden lg:block">
-          <ul className="flex items-center gap-1">
-            {navItems.map((item) => (
-              <li key={item.label}>
-                <a
-                  href={item.href}
-                  className={`inline-flex h-10 items-center rounded-md px-3 text-sm ${linkClass(isActive(item.id))}`}
-                  aria-current={isActive(item.id) ? "location" : undefined}
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))}
+          <ul className="flex items-center gap-0.5">
+            {navItems.map((item) => {
+              const current = isCurrent(item);
+              return (
+                <li key={item.label}>
+                  <Link
+                    href={item.href}
+                    className={`inline-flex h-10 items-center rounded-md px-3 text-sm ${linkClass(current)}`}
+                    aria-current={current ? "page" : undefined}
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </nav>
 
@@ -132,18 +140,21 @@ export function SiteHeader() {
       >
         <nav aria-label="Mobile">
           <ul className="flex flex-col">
-            {navItems.map((item) => (
-              <li key={item.label}>
-                <a
-                  href={item.href}
-                  onClick={() => setMenuOpen(false)}
-                  className={`flex min-h-12 items-center text-base ${linkClass(isActive(item.id))}`}
-                  aria-current={isActive(item.id) ? "location" : undefined}
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))}
+            {navItems.map((item) => {
+              const current = isCurrent(item);
+              return (
+                <li key={item.label}>
+                  <Link
+                    href={item.href}
+                    onClick={() => setMenuOpen(false)}
+                    className={`flex min-h-12 items-center text-base ${linkClass(current)}`}
+                    aria-current={current ? "page" : undefined}
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </nav>
         <ExternalLink

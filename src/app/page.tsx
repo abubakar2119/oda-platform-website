@@ -1,4 +1,5 @@
 import { Contribute } from "@/components/contribute";
+import { LocalSetupTeaser } from "@/components/local-setup-teaser";
 import { DataOverview } from "@/components/data-overview";
 import { Developer } from "@/components/developer";
 import { Documentation } from "@/components/documentation";
@@ -26,6 +27,7 @@ export default function Home() {
         <HowItWorks />
         <TechStack />
         <Documentation />
+        <LocalSetupTeaser />
         <Developer />
         <Contribute />
       </main>
