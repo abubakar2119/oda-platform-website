@@ -317,7 +317,7 @@ export default function Home() {
                   </a>
 
                   <a
-                    href="https://www.drupal.org/u/abubakar.dev2119"
+                    href="http://classic.drupal.org/u/muhammad-abubakar-0"
                     target="_blank"
                     rel="noreferrer"
                     className="rounded-full border border-slate-300 px-6 py-3 font-semibold transition hover:border-blue-500 dark:border-white/20"
@@ -347,7 +347,7 @@ export default function Home() {
         {/* Footer */}
         <footer className="border-t border-slate-200 px-6 py-9 dark:border-white/10">
           <div className="mx-auto flex max-w-6xl flex-col justify-between gap-4 text-sm text-slate-500 sm:flex-row">
-           <p>© {year} Open Data Analysis Platform.</p>            <p>Built with Drupal 12 and open-source technologies.</p>
+            <p>© {year} Open Data Analysis Platform.</p>            <p>Built with Drupal 12 and open-source technologies.</p>
           </div>
         </footer>
       </div>
