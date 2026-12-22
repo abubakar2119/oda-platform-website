@@ -53,7 +53,8 @@ export function DataFlowDiagram() {
         { title: "Import management", sub: "oda_import", status: "in-progress" },
         { title: "Stored data", sub: "oda_core", status: "built" },
         { title: "Views and Charts", sub: "/oda/poc/*", status: "proof" },
-        { title: "Visitor pages", sub: "read the stored copy", status: "proof" },
+        { title: "Table and chart pages", sub: "read the stored copy", status: "proof" },
+        { title: "GDP dashboard", sub: "calls the API on a cache miss", status: "proof" },
       ]}
     />
   );

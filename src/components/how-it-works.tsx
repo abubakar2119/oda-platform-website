@@ -14,7 +14,7 @@ const steps: Step[] = [
     title: "World Bank API",
     module: "External source",
     description:
-      "Public indicator data. Only the background importer talks to it.",
+      "Public indicator data. The importer calls it, and so does the GDP dashboard when its cache misses.",
     status: "built",
   },
   {
@@ -68,8 +68,8 @@ export function HowItWorks() {
         </h2>
         <p className={lead}>
           Data moves in one direction, from the World Bank to the database and
-          then to the pages. The importer is the only part that makes outside
-          requests.
+          then to the pages. The importer makes most outside requests. The GDP
+          dashboard also calls the API when its cache misses.
         </p>
 
         <ol className="mt-12 grid grid-cols-1 gap-4 lg:grid-cols-3">

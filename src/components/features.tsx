@@ -70,7 +70,7 @@ const features: Feature[] = [
   {
     title: "Local Data Copy",
     description:
-      "Visitor pages read the platform’s own copy of the data. They never call the World Bank API.",
+      "The table and chart pages read the platform’s own copy of the data, not the World Bank API. The GDP dashboard is the exception.",
     icon: "copy",
     status: "proof",
   },

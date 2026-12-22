@@ -72,7 +72,7 @@ export const docPages: DocPage[] = [
         blocks: [
           {
             type: "p",
-            text: "The Open Data Analysis Platform (ODA) is a Drupal 12 project that copies public indicators from the World Bank API into its own database, then shows them as Views tables and Charts-module charts. Visitors only ever read the platform's own copy. Page views never call the World Bank.",
+            text: "The Open Data Analysis Platform (ODA) is a Drupal 12 project that copies public indicators from the World Bank API into its own database, then shows them as Views tables and Charts-module charts. The table and chart pages read the platform's own copy. The GDP dashboard is the exception: it calls the World Bank API when its cache misses.",
           },
           { type: "diagram", name: "data-flow" },
           {
@@ -307,7 +307,7 @@ export const docPages: DocPage[] = [
         blocks: [
           {
             type: "p",
-            text: "An importer copies public statistics from an outside source (first: the World Bank) into our own database. A data model stores them as small rows. Views and the Charts module turn those rows into tables and charts. Visitors only see our copy of the data.",
+            text: "An importer copies public statistics from an outside source (first: the World Bank) into our own database. A data model stores them as small rows. Views and the Charts module turn those rows into tables and charts. The table and chart pages show only our copy of the data. The GDP dashboard is the exception.",
           },
           { type: "diagram", name: "architecture" },
         ],

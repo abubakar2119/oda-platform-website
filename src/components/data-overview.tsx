@@ -26,8 +26,9 @@ export function DataOverview() {
         </h2>
         <p className={lead}>
           The platform stores each World Bank value as one row: indicator,
-          country, year and value. Visitors read this stored copy, so their
-          pages never call the World Bank API.
+          country, year and value. The table and chart pages read this stored
+          copy and do not call the World Bank API. The GDP dashboard is the
+          exception: it calls the API when its cache misses.
         </p>
 
         <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-[1.4fr_1fr]">
