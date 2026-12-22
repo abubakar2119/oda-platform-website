@@ -263,7 +263,7 @@ export default function Home() {
           <div className="mx-auto max-w-5xl">
             <div className="grid items-center gap-10 md:grid-cols-[1fr_2fr]">
               <div className="flex justify-center">
-                <div className="h-60 w-60c overflow-hidden rounded-full border-4 border-blue-500/20 shadow-xl">
+                <div className="h-60 w-60 overflow-hidden rounded-full border-4 border-blue-500/20 shadow-xl">
                   <img
                     src="/profile.jpg"
                     alt="Abubakar - Drupal Developer"
