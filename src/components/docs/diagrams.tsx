@@ -8,7 +8,7 @@ function Flow({ nodes, label }: { nodes: Node[]; label: string }) {
     <figure className="my-6">
       <ol
         aria-label={label}
-        className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(0,1fr))]"
+        className="grid grid-cols-1 gap-3 sm:grid-cols-2"
       >
         {nodes.map((node, index) => (
           <li
@@ -16,7 +16,7 @@ function Flow({ nodes, label }: { nodes: Node[]; label: string }) {
             className="relative rounded-lg border border-slate-200 bg-white p-4 dark:border-white/10 dark:bg-navy-800/50"
           >
             <p className="font-semibold">{node.title}</p>
-            <p className="mt-1 font-mono text-xs text-brand dark:text-accent">
+            <p className="mt-1 break-all font-mono text-xs text-brand dark:text-accent">
               {node.sub}
             </p>
             <div className="mt-3">
