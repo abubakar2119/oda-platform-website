@@ -317,7 +317,7 @@ export default function Home() {
                   </a>
 
                   <a
-                    href="http://classic.drupal.org/u/muhammad-abubakar-0"
+                    href="https://classic.drupal.org/u/muhammad-abubakar-0"
                     target="_blank"
                     rel="noreferrer"
                     className="rounded-full border border-slate-300 px-6 py-3 font-semibold transition hover:border-blue-500 dark:border-white/20"
