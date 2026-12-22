@@ -46,7 +46,11 @@ const features = [
   ["👥", "Population Data", "Compare population data across years."],
   ["🔌", "World Bank API", "Retrieve indicator data from the World Bank."],
   ["⚡", "Caching", "Use Drupal caching to reduce repeated API requests."],
-  ["📊", "Data Visualization", "Present information through charts and tables."],
+  [
+    "📊",
+    "Data Visualization",
+    "Present information through charts and tables.",
+  ],
 ];
 
 export default function Home() {
@@ -60,7 +64,6 @@ export default function Home() {
   return (
     <main className={dark ? "dark min-h-screen" : "min-h-screen"}>
       <div className="min-h-screen bg-white text-slate-900 transition-colors dark:bg-[#080d19] dark:text-white">
-
         {/* Navigation */}
         <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-white/10 dark:bg-[#080d19]/90">
           <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
@@ -69,11 +72,21 @@ export default function Home() {
             </a>
 
             <div className="hidden items-center gap-7 text-sm font-medium md:flex">
-              <a href="#about" className="hover:text-blue-500">About</a>
-              <a href="#features" className="hover:text-blue-500">Features</a>
-              <a href="#documentation" className="hover:text-blue-500">Documentation</a>
-              <a href="#technology" className="hover:text-blue-500">Technology</a>
-              <a href="#developer" className="hover:text-blue-500">Developer</a>
+              <a href="#about" className="hover:text-blue-500">
+                About
+              </a>
+              <a href="#features" className="hover:text-blue-500">
+                Features
+              </a>
+              <a href="#documentation" className="hover:text-blue-500">
+                Documentation
+              </a>
+              <a href="#technology" className="hover:text-blue-500">
+                Technology
+              </a>
+              <a href="#developer" className="hover:text-blue-500">
+                Developer
+              </a>
             </div>
 
             <div className="flex items-center gap-3">
@@ -111,16 +124,22 @@ export default function Home() {
             </h1>
 
             <p className="mx-auto mt-7 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-400">
-              Explore global economic data, understand development trends,
-              and discover insights through an open-source platform powered
-              by Drupal and World Bank indicators.
+              Explore global economic data, understand development trends, and
+              discover insights through an open-source platform powered by
+              Drupal and World Bank indicators.
             </p>
 
             <div className="mt-10 flex flex-wrap justify-center gap-4">
-              <a href="#features" className="rounded-full bg-blue-600 px-7 py-3.5 font-semibold text-white hover:bg-blue-700">
+              <a
+                href="#features"
+                className="rounded-full bg-blue-600 px-7 py-3.5 font-semibold text-white hover:bg-blue-700"
+              >
                 Explore Features →
               </a>
-              <a href="#documentation" className="rounded-full border border-slate-300 px-7 py-3.5 font-semibold hover:border-blue-500 dark:border-white/20">
+              <a
+                href="#documentation"
+                className="rounded-full border border-slate-300 px-7 py-3.5 font-semibold hover:border-blue-500 dark:border-white/20"
+              >
                 Read Documentation
               </a>
             </div>
@@ -129,8 +148,12 @@ export default function Home() {
             <div className="mx-auto mt-20 max-w-4xl rounded-2xl border border-slate-200 bg-slate-50 p-5 text-left shadow-2xl dark:border-white/10 dark:bg-[#111b2e]">
               <div className="mb-5 flex items-center justify-between">
                 <div>
-                  <p className="text-sm text-slate-500 dark:text-slate-400">DATA OVERVIEW</p>
-                  <h2 className="mt-1 text-xl font-bold">Global Economic Indicators</h2>
+                  <p className="text-sm text-slate-500 dark:text-slate-400">
+                    DATA OVERVIEW
+                  </p>
+                  <h2 className="mt-1 text-xl font-bold">
+                    Global Economic Indicators
+                  </h2>
                 </div>
                 <span className="rounded-full bg-green-500/10 px-3 py-1 text-xs text-green-600 dark:text-green-400">
                   ● World Bank Data
@@ -143,26 +166,49 @@ export default function Home() {
                   ["Population", "SP.POP.TOTL", "Population trends"],
                   ["Source", "World Bank", "External data provider"],
                 ].map(([title, value, description]) => (
-                  <div key={title} className="rounded-xl border border-slate-200 bg-white p-4 dark:border-white/10 dark:bg-[#18243a]">
-                    <p className="text-sm text-slate-500 dark:text-slate-400">{title}</p>
-                    <p className="mt-3 text-lg font-bold text-blue-600 dark:text-blue-400">{value}</p>
-                    <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">{description}</p>
+                  <div
+                    key={title}
+                    className="rounded-xl border border-slate-200 bg-white p-4 dark:border-white/10 dark:bg-[#18243a]"
+                  >
+                    <p className="text-sm text-slate-500 dark:text-slate-400">
+                      {title}
+                    </p>
+                    <p className="mt-3 text-lg font-bold text-blue-600 dark:text-blue-400">
+                      {value}
+                    </p>
+                    <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
+                      {description}
+                    </p>
                   </div>
                 ))}
               </div>
 
               <div className="mt-5 rounded-xl border border-slate-200 bg-white p-5 dark:border-white/10 dark:bg-[#18243a]">
                 <div className="mb-5 flex items-center justify-between">
-                  <p className="font-semibold">Indicator Visualization Preview</p>
-                  <span className="text-xs text-slate-500">Illustrative design</span>
+                  <p className="font-semibold">
+                    Indicator Visualization Preview
+                  </p>
+                  <span className="text-xs text-slate-500">
+                    Illustrative design
+                  </span>
                 </div>
                 <div className="flex h-36 items-end gap-3">
-                  {[35, 55, 42, 72, 60, 88, 68, 96, 78, 100].map((height, i) => (
-                    <div key={i} className="flex-1 rounded-t-md bg-blue-500/80 transition-all hover:bg-blue-400" style={{ height: `${height}%` }} />
-                  ))}
+                  {[35, 55, 42, 72, 60, 88, 68, 96, 78, 100].map(
+                    (height, i) => (
+                      <div
+                        key={i}
+                        className="flex-1 rounded-t-md bg-blue-500/80 transition-all hover:bg-blue-400"
+                        style={{ height: `${height}%` }}
+                      />
+                    ),
+                  )}
                 </div>
                 <div className="mt-3 flex justify-between text-xs text-slate-500">
-                  <span>2015</span><span>2017</span><span>2019</span><span>2021</span><span>2024</span>
+                  <span>2015</span>
+                  <span>2017</span>
+                  <span>2019</span>
+                  <span>2021</span>
+                  <span>2024</span>
                 </div>
               </div>
             </div>
@@ -170,10 +216,17 @@ export default function Home() {
         </section>
 
         {/* About */}
-        <section id="about" className="border-y border-slate-200 bg-slate-50 px-6 py-20 dark:border-white/10 dark:bg-[#0d1525]">
+        <section
+          id="about"
+          className="border-y border-slate-200 bg-slate-50 px-6 py-20 dark:border-white/10 dark:bg-[#0d1525]"
+        >
           <div className="mx-auto max-w-5xl">
-            <p className="text-sm font-bold uppercase tracking-widest text-blue-600">About the project</p>
-            <h2 className="mt-4 text-3xl font-bold md:text-4xl">Making global data easier to explore.</h2>
+            <p className="text-sm font-bold uppercase tracking-widest text-blue-600">
+              About the project
+            </p>
+            <h2 className="mt-4 text-3xl font-bold md:text-4xl">
+              Making global data easier to explore.
+            </h2>
             <p className="mt-6 max-w-3xl leading-8 text-slate-600 dark:text-slate-400">
               Open Data Analysis Platform is an open-source project built with
               Drupal 12. It connects to the World Bank API to retrieve economic
@@ -192,8 +245,12 @@ export default function Home() {
         <section id="features" className="px-6 py-24">
           <div className="mx-auto max-w-6xl">
             <div className="text-center">
-              <p className="text-sm font-bold uppercase tracking-widest text-blue-600">What it offers</p>
-              <h2 className="mt-4 text-3xl font-bold md:text-4xl">Platform Features</h2>
+              <p className="text-sm font-bold uppercase tracking-widest text-blue-600">
+                What it offers
+              </p>
+              <h2 className="mt-4 text-3xl font-bold md:text-4xl">
+                Platform Features
+              </h2>
               <p className="mx-auto mt-4 max-w-xl text-slate-600 dark:text-slate-400">
                 Tools and capabilities designed for exploring economic data.
               </p>
@@ -201,10 +258,15 @@ export default function Home() {
 
             <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {features.map(([icon, title, description]) => (
-                <article key={title} className="rounded-2xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:border-blue-500 dark:border-white/10 dark:bg-[#111b2e]">
+                <article
+                  key={title}
+                  className="rounded-2xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:border-blue-500 dark:border-white/10 dark:bg-[#111b2e]"
+                >
                   <div className="text-3xl">{icon}</div>
                   <h3 className="mt-5 text-xl font-bold">{title}</h3>
-                  <p className="mt-3 leading-7 text-slate-600 dark:text-slate-400">{description}</p>
+                  <p className="mt-3 leading-7 text-slate-600 dark:text-slate-400">
+                    {description}
+                  </p>
                 </article>
               ))}
             </div>
@@ -212,27 +274,50 @@ export default function Home() {
         </section>
 
         {/* Documentation */}
-        <section id="documentation" className="border-y border-slate-200 bg-slate-50 px-6 py-24 dark:border-white/10 dark:bg-[#0d1525]">
+        <section
+          id="documentation"
+          className="border-y border-slate-200 bg-slate-50 px-6 py-24 dark:border-white/10 dark:bg-[#0d1525]"
+        >
           <div className="mx-auto max-w-6xl">
             <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
               <div>
-                <p className="text-sm font-bold uppercase tracking-widest text-blue-600">Learn and explore</p>
-                <h2 className="mt-4 text-3xl font-bold md:text-4xl">Project Documentation</h2>
+                <p className="text-sm font-bold uppercase tracking-widest text-blue-600">
+                  Learn and explore
+                </p>
+                <h2 className="mt-4 text-3xl font-bold md:text-4xl">
+                  Project Documentation
+                </h2>
                 <p className="mt-4 text-slate-600 dark:text-slate-400">
-                  Technical guides and project decisions from our GitHub repository.
+                  Technical guides and project decisions from our GitHub
+                  repository.
                 </p>
               </div>
-              <a href="https://github.com/abubakar2119/Drupal-Open-Data-Analysis-Platform/tree/main/docs" target="_blank" rel="noreferrer" className="font-semibold text-blue-600 hover:underline">
+              <a
+                href="https://github.com/abubakar2119/Drupal-Open-Data-Analysis-Platform/tree/main/docs"
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-blue-600 hover:underline"
+              >
                 View all documentation ↗
               </a>
             </div>
 
             <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {docs.map((doc) => (
-                <a key={doc.title} href={doc.link} target="_blank" rel="noreferrer" className="group rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-blue-500 dark:border-white/10 dark:bg-[#111b2e]">
+                <a
+                  key={doc.title}
+                  href={doc.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-blue-500 dark:border-white/10 dark:bg-[#111b2e]"
+                >
                   <span className="text-3xl">{doc.icon}</span>
-                  <h3 className="mt-5 text-lg font-bold group-hover:text-blue-500">{doc.title} ↗</h3>
-                  <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-400">{doc.description}</p>
+                  <h3 className="mt-5 text-lg font-bold group-hover:text-blue-500">
+                    {doc.title} ↗
+                  </h3>
+                  <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-400">
+                    {doc.description}
+                  </p>
                 </a>
               ))}
             </div>
@@ -242,18 +327,34 @@ export default function Home() {
         {/* Technology */}
         <section id="technology" className="px-6 py-24">
           <div className="mx-auto max-w-5xl text-center">
-            <p className="text-sm font-bold uppercase tracking-widest text-blue-600">Built with</p>
-            <h2 className="mt-4 text-3xl font-bold md:text-4xl">Technology Stack</h2>
+            <p className="text-sm font-bold uppercase tracking-widest text-blue-600">
+              Built with
+            </p>
+            <h2 className="mt-4 text-3xl font-bold md:text-4xl">
+              Technology Stack
+            </h2>
             <div className="mt-12 flex flex-wrap justify-center gap-4">
-              {["Drupal 12", "PHP", "Symfony", "MariaDB", "World Bank API", "Charts", "Views", "DDEV", "Git"].map((tech) => (
-                <span key={tech} className="rounded-full border border-slate-200 bg-slate-50 px-6 py-3 font-medium dark:border-white/10 dark:bg-[#111b2e]">
+              {[
+                "Drupal 12",
+                "PHP",
+                "Symfony",
+                "MariaDB",
+                "World Bank API",
+                "Charts",
+                "Views",
+                "DDEV",
+                "Git",
+              ].map((tech) => (
+                <span
+                  key={tech}
+                  className="rounded-full border border-slate-200 bg-slate-50 px-6 py-3 font-medium dark:border-white/10 dark:bg-[#111b2e]"
+                >
                   {tech}
                 </span>
               ))}
             </div>
           </div>
         </section>
-
 
         {/* About the Developer */}
         <section
@@ -282,21 +383,26 @@ export default function Home() {
                 </h2>
 
                 <p className="mt-5 leading-8 text-slate-600 dark:text-slate-400">
-                  I'm a Drupal developer and open-source contributor
-                  passionate about building useful solutions with modern
-                  web technologies. I enjoy learning, solving technical
-                  challenges and contributing to the Drupal community.
+                  I'm a Drupal developer and open-source contributor passionate
+                  about building useful solutions with modern web technologies.
+                  I enjoy learning, solving technical challenges and
+                  contributing to the Drupal community.
                 </p>
 
                 <p className="mt-4 leading-8 text-slate-600 dark:text-slate-400">
-                  I'm currently developing the Open Data Analysis Platform
-                  with Drupal 12 and the World Bank API. My goal is to make
-                  global economic data easier to explore, understand and
-                  visualize.
+                  I'm currently developing the Open Data Analysis Platform with
+                  Drupal 12 and the World Bank API. My goal is to make global
+                  economic data easier to explore, understand and visualize.
                 </p>
 
                 <div className="mt-6 flex flex-wrap gap-3">
-                  {["Drupal", "PHP", "Symfony", "Open Source", "API Integration"].map((skill) => (
+                  {[
+                    "Drupal",
+                    "PHP",
+                    "Symfony",
+                    "Open Source",
+                    "API Integration",
+                  ].map((skill) => (
                     <span
                       key={skill}
                       className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium dark:border-white/10 dark:bg-[#111b2e]"
@@ -330,15 +436,22 @@ export default function Home() {
           </div>
         </section>
 
-
         {/* CTA */}
         <section className="px-6 pb-24">
           <div className="mx-auto max-w-5xl rounded-3xl bg-blue-600 px-8 py-14 text-center text-white md:px-16">
-            <h2 className="text-3xl font-bold md:text-4xl">Explore the project on GitHub.</h2>
+            <h2 className="text-3xl font-bold md:text-4xl">
+              Explore the project on GitHub.
+            </h2>
             <p className="mx-auto mt-5 max-w-xl leading-7 text-blue-100">
-              Discover the source code, follow development progress and contribute to the project.
+              Discover the source code, follow development progress and
+              contribute to the project.
             </p>
-            <a href="https://github.com/abubakar2119/Drupal-Open-Data-Analysis-Platform" target="_blank" rel="noreferrer" className="mt-8 inline-block rounded-full bg-white px-7 py-3.5 font-bold text-blue-700 hover:bg-blue-50">
+            <a
+              href="https://github.com/abubakar2119/Drupal-Open-Data-Analysis-Platform"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-8 inline-block rounded-full bg-white px-7 py-3.5 font-bold text-blue-700 hover:bg-blue-50"
+            >
               Visit GitHub Repository ↗
             </a>
           </div>
@@ -347,7 +460,8 @@ export default function Home() {
         {/* Footer */}
         <footer className="border-t border-slate-200 px-6 py-9 dark:border-white/10">
           <div className="mx-auto flex max-w-6xl flex-col justify-between gap-4 text-sm text-slate-500 sm:flex-row">
-            <p>© {year} Open Data Analysis Platform.</p>            <p>Built with Drupal 12 and open-source technologies.</p>
+            <p>© {year} Open Data Analysis Platform.</p>{" "}
+            <p>Built with Drupal 12 and open-source technologies.</p>
           </div>
         </footer>
       </div>
